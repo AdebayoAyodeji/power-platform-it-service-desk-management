@@ -101,6 +101,22 @@ Production deployment, Power Platform Pipelines, and CI/CD automation are planne
 
 **Completed:** Development, managed solution deployment to Test, and core functional testing, Production deployment, Power Platform Pipelines, and enhanced CoE-aligned governance.
 
+## Solution Package
+
+***A potentially unsafe link has been removed***
+
+The package contains the Power Platform solution components, including:
+
+- Dataverse tables, relationships, and configurations
+- Model-driven app, forms, and views
+- Power Automate workflows
+- Business rules and business process flows
+- Security roles and access configurations
+
+The solution was deployed from Development to Test using a managed solution.
+
+**Note:** Personal email addresses were replaced with example values. Connection settings may require reconfiguration, and the modified package has not been independently tested for importability.
+
 ## Author
 
 **Adebayo Ayodeji**
