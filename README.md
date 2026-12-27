@@ -30,6 +30,26 @@ This project addresses those requirements through a Dataverse-backed application
 
 ## Key Features
 
+### Dataverse Tables 
+
+<img width="2934" height="1773" alt="dataverse-tables" src="https://github.com/user-attachments/assets/bac58bc9-4b54-4007-ba30-1ca12baa20c3" />
+
+### Table Relationships
+
+| Table | Related Table | Relationship | Type |
+|---|---|---|---|
+| Ticket | Employee | Assigned Agent | Many-to-One (N:1) |
+| Ticket | Employee | Requested By | Many-to-One (N:1) |
+| Ticket | Support Category | Category | Many-to-One (N:1) |
+| Employee | Dataverse User | Linked User | Many-to-One (N:1) |
+
+### Main Form 
+<img width="2010" height="1593" alt="image" src="https://github.com/user-attachments/assets/37dc54d6-883b-41c3-9aa3-106eca149878" />
+
+### All Views
+* From New Tickets to Resolved tickets
+<img width="3834" height="1788" alt="image" src="https://github.com/user-attachments/assets/babb8ace-70bb-4f49-a383-7c9c3fd01c10" />
+
 ### Ticket Management
 - Create and manage IT support tickets.
 - Categorise requests and assign support agents.
@@ -46,6 +66,10 @@ Five Power Automate flows support the application:
 5. **Overdue Ticket Escalation:** Identifies overdue tickets and sends escalation notifications.
 
 The escalation workflow also uses an escalation flag to prevent repeated notifications for previously escalated tickets.
+
+### WorkFlows
+<img width="2958" height="1434" alt="image" src="https://github.com/user-attachments/assets/8ccf1db5-a20f-4fae-9095-466f0ae7f933" />
+
 
 ### Security
 - Custom IT Support Agent security role.
