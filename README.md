@@ -131,13 +131,15 @@ The solution was developed and deployed using a structured ALM approach.
 
 ## Challenges and Lessons Learned
 
-**Dataverse data migration:** Managed solution deployment transferred the application components but not existing table records. Required reference data was created separately in Test.
+**Dataverse data migration:** Managed solution deployment transferred application components but not existing records. Required reference data was created separately in Test.
 
-**Missing lookup values:** A notification flow initially failed because the Requested By field was empty. Providing a valid Employee record resolved the issue.
+**Missing lookup values:** A notification flow initially failed because the Requested By field was empty. Adding a valid Employee record resolved the issue.
 
-**Flow validation:** Testing confirmed the importance of checking run history, action inputs, and lookup values when troubleshooting Power Automate.
+**Power Automate troubleshooting:** The Ticket Resolution Notification flow returned a 404 error due to an incorrect Row ID reference. Recreating the Get a row by ID action resolved the issue, and subsequent testing confirmed successful email delivery.
 
-**Power Platform Pipelines:** Configuring the Development → QA → Production deployment process highlighted Managed Environment requirements, connection references, and solution version management. Successful deployments confirmed the importance of validating solutions across environments.
+**Flow validation:** Troubleshooting highlighted the importance of reviewing run history, action inputs, and dynamic lookup values.
+
+**Power Platform Pipelines:** Deploying across Development, QA, and Production highlighted Managed Environment requirements, connection references, and solution version management.
 
 ## Governance and ALM
 
