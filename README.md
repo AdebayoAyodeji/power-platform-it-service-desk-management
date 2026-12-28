@@ -90,6 +90,10 @@ The escalation workflow also uses an escalation flag to prevent repeated notific
 
 <img width="3810" height="516" alt="image" src="https://github.com/user-attachments/assets/b5784c03-ca29-4359-9666-d5664a0137fa" />
 
+<img width="3801" height="1863" alt="Dev_to_QA" src="https://github.com/user-attachments/assets/5b79ac99-a291-404c-ac57-28606d7a1167" />
+
+<img width="2607" height="1740" alt="QA_Prod" src="https://github.com/user-attachments/assets/70da42e5-64f3-49b7-a37e-3912450569c1" />
+
 The solution was developed and deployed using a structured ALM approach.
 
 **Development**
@@ -103,6 +107,13 @@ The solution was developed and deployed using a structured ALM approach.
 - Imported version 1.0.0.1 into the Test environment.
 - Configured the required reference data.
 - Validated the application and automated workflows.
+
+**Production**
+
+- Configured a dedicated Production environment.
+- Deployed the managed solution from QA to Production using Power Platform Pipelines.
+- Successfully deployed solution version 1.0.0.3.
+- Validated the application and automated workflows in the Production environment.
 
 ### Deployment Validation
 
@@ -126,11 +137,12 @@ The solution was developed and deployed using a structured ALM approach.
 
 **Flow validation:** Testing confirmed the importance of checking run history, action inputs, and lookup values when troubleshooting Power Automate.
 
+**Power Platform Pipelines:** Configuring the Development → QA → Production deployment process highlighted Managed Environment requirements, connection references, and solution version management. Successful deployments confirmed the importance of validating solutions across environments.
+
 ## Governance and ALM
 
 The project follows CoE-aligned practices, including environment separation, managed solution deployment, security configuration, and functional validation.
-
-Production deployment, Power Platform Pipelines, and CI/CD automation are planned extensions.
+Power Platform Pipelines were successfully used to deploy and validate the solution across Development, QA, and Production environments. CI/CD automation are planned extensions.
 
 ## Project Status
 
@@ -148,9 +160,9 @@ The package contains the Power Platform solution components, including:
 - Business rules and business process flows
 - Security roles and access configurations
 
-The solution was deployed from Development to Test using a managed solution.
+The solution was initially deployed to Test using a managed solution package, followed by successful deployments across Development, QA, and Production using Power Platform Pipelines.
 
-**Note:** Personal email addresses were replaced with example values. Connection settings may require reconfiguration, and the modified package has not been independently tested for importability.
+**Note:** Personal email addresses were replaced with example values. Connection settings may require reconfiguration.
 
 ## Author
 
