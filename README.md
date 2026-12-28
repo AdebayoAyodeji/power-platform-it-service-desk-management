@@ -70,6 +70,9 @@ The escalation workflow also uses an escalation flag to prevent repeated notific
 ### WorkFlows
 <img width="2958" height="1434" alt="image" src="https://github.com/user-attachments/assets/8ccf1db5-a20f-4fae-9095-466f0ae7f933" />
 
+<img width="4200" height="1350" alt="IT Service Desk Power Automate Workflows" src="https://github.com/user-attachments/assets/823ba59e-86b4-4700-9336-ce8bc14729ab" />
+
+<img width="4200" height="1350" alt="IT Service Desk Power Automate Workflows Grid 2" src="https://github.com/user-attachments/assets/92b09cd0-a708-4c50-a656-85a8fa3b22f3" />
 
 ### Security
 - Custom IT Support Agent security role.
@@ -77,7 +80,15 @@ The escalation workflow also uses an escalation flag to prevent repeated notific
 - Employee-to-Dataverse User relationship.
 - Record-sharing automation for assigned tickets.
 
+<img width="3765" height="1521" alt="image" src="https://github.com/user-attachments/assets/f4c7a0b7-efae-4f43-8fe9-24105ddc808d" />
+
+* resolution-notes-business-rule.png
+  
+<img width="2901" height="1710" alt="image" src="https://github.com/user-attachments/assets/96660ff6-b309-416d-85cf-02af4b090c85" />
+
 ## Application Lifecycle Management
+
+<img width="3810" height="516" alt="image" src="https://github.com/user-attachments/assets/b5784c03-ca29-4359-9666-d5664a0137fa" />
 
 The solution was developed and deployed using a structured ALM approach.
 
